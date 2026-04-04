@@ -1,5 +1,26 @@
 # PokemonCenterApi
+## Test Assignment
+API: https://petstore.swagger.io/
+Task: Set up a test framework and automate three endpoints for the Pet entity:
 
+1. POST /pet
+2. GET /pet/{petId}
+3. DELETE /pet/{petId}
+Implement a few tests for each endpoint above. It is up to you to decide which exact scenarios to cover based on your experience.
+
+## Requirements:
+The code should demonstrate your approach to automation architecture and clean code.
+Implementation of BDD through Reqnroll.
+Deliverable: a link to a GitHub/GitLab repository with automated tests
+Duration: try not to spend more than ~2hrs on this.
+
+## Feedback
+The candidate’s quality in both technical and test scenarios were lacking what we expected from a minimum standard.
+Test cases were simple and did not provide any effective reasonable tests.
+Use of global context objects was confusing.
+Lack of block control which we deem as necessary for these types of tests.
+
+## Project descriptiom
 BDD API test automation suite for the [Swagger Petstore](https://petstore.swagger.io) REST API, built with .NET 10, Reqnroll, and NUnit.
 
 ## Tech Stack
